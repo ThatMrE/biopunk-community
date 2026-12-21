@@ -2,173 +2,738 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Biopunk - Nobody will televise the revolution.</title>
-<meta name="description" content="biopunk.community maps the whole Biopunk movement as one process — twelve stages from play and learning to clinic, testing, regulation and speculation about the future. Polygenik, Cellsius, Crab Lab, the Biohackathon, Primordia Grants, Biopunk Lab, Biopunk House, Biopunk VC, Fathomm, Temple Lab, the Biological Frontier Foundation, and the Emergence Institute — plus the Global Biolab Atlas." />
+<meta name="description" content="biopunk.community is the hub for the Biopunk ecosystem — Houses, Labs, News, Grants, and Capital — and maps the movement as one process: twelve stages from play and learning to clinic, testing, regulation and speculation about the future. Polygenik, Cellsius, Crab Lab, the Biohackathon, Primordia Grants, Biopunk Lab, Biopunk House, Biopunk VC, Fathomm, Temple Lab, the Biological Frontier Foundation, and the Emergence Institute — plus the Global Biolab Atlas and Biopunk News." />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0a0a0a" />
+<link rel="canonical" href="https://biopunk.community/" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <meta property="og:title" content="Biopunk - Nobody will televise the revolution." />
-<meta property="og:description" content="The open biotech movement, mapped end to end — eleven stages from play to regulation." />
+<meta property="og:description" content="The hub for the Biopunk ecosystem. Houses, Labs, News, Grants, and Capital, mapped as twelve stages from play to speculation about the future." />
 <meta property="og:type" content="website" />
+<meta property="og:url" content="https://biopunk.community/" />
+<meta property="og:site_name" content="Biopunk Community" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:image" content="https://biopunk.community/og.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Biopunk Community on a black field. Nobody will televise the revolution. Houses, Labs, News, Grants, and Capital." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Biopunk - Nobody will televise the revolution." />
+<meta name="twitter:description" content="The hub for the Biopunk ecosystem. Houses, Labs, News, Grants, and Capital, mapped as twelve stages from play to speculation about the future." />
+<meta name="twitter:image" content="https://biopunk.community/og.png" />
+<meta name="twitter:image:alt" content="Biopunk Community on a black field. Nobody will televise the revolution. Houses, Labs, News, Grants, and Capital." />
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Biopunk Community",
+  "url": "https://biopunk.community/",
+  "description": "biopunk.community is the hub for the Biopunk ecosystem — Houses, Labs, News, Grants, and Capital — and maps the movement as one process: twelve stages from play and learning to clinic, testing, regulation and speculation about the future. Polygenik, Cellsius, Crab Lab, the Biohackathon, Primordia Grants, Biopunk Lab, Biopunk House, Biopunk VC, Fathomm, Temple Lab, the Biological Frontier Foundation, and the Emergence Institute — plus the Global Biolab Atlas and Biopunk News.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biopunk Community",
+    "url": "https://biopunk.community/",
+    "email": "hello@biopunklab.com",
+    "logo": "https://biopunk.community/apple-touch-icon.png"
+  }
+}
+</script>
 <style>
-  :root{
-    --bg:#0a0a0a;
-    --bg-2:#111210;
-    --ink:#f2efe6;
-    --muted:#8a8a82;
-    --line:#26261f;
-    --acid:#b4ff00;
-    --yellow:#ffd600;
-    --pink:#ff6fa8;
-    --bone:#f2efe6;
-    --cyan:#5fd7ff;
-    --mono:'Courier New',ui-monospace,SFMono-Regular,Menlo,monospace;
-    --sans:'Helvetica Neue',Arial,sans-serif;
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("fonts/jetbrains-mono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root {
+  --bg: #0a0a0a;
+  --bg-2: #111210;
+  --ink: #f2efe6;
+  --body: #c8c6bc;
+  --meta: #a8a69c;
+  --muted: #a8a69c;
+  --line: #2c2c24;
+  --acid: #b4ff00;
+  --yellow: #ffd600;
+  --pink: #ff6fa8;
+  --bone: #f2efe6;
+  --cyan: #5fd7ff;
+  --hover: #1c1d18;
+  --j-meta: #24300c;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, "Courier New", monospace;
+  --sans: "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --nav-h: 72px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-padding-top: calc(var(--nav-h) + 12px); }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+::selection { background: var(--acid); color: #000; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible, .nav-check:focus-visible + .nav-burger {
+  outline: 2px solid var(--acid);
+  outline-offset: 3px;
+}
+.btn.solid:focus-visible, .navcta:focus-visible, .skip:focus-visible {
+  outline-color: var(--ink);
+}
+.jstep:focus-visible, .cta-secondary a:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+main:focus { outline: none; }
+.skip {
+  position: fixed;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -120%);
+  background: var(--acid);
+  color: #000;
+  padding: 12px 16px;
+  z-index: 80;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.skip:focus,
+.skip:focus-visible {
+  top: calc(var(--nav-h) + 10px);
+  transform: translate(-50%, 0);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-left: max(28px, env(safe-area-inset-left));
+  padding-right: max(28px, env(safe-area-inset-right));
+}
+.mono { font-family: var(--mono); font-weight: 500; text-transform: uppercase; letter-spacing: .14em; font-size: 12px; }
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(10, 10, 10, .94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: var(--nav-h);
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.logo {
+  order: 1;
+  margin-right: auto;
+  flex: none;
+  font-family: var(--mono);
+  font-weight: 700;
+  letter-spacing: .2em;
+  font-size: 16px;
+}
+.logo b { color: var(--acid); }
+.navlinks {
+  order: 2;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.navlinks a {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--meta);
+  padding: 16px 0;
+  white-space: nowrap;
+}
+.navlinks a:hover { color: var(--ink); }
+.navcta {
+  order: 3;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--acid);
+  color: var(--acid);
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.navcta:hover { background: var(--acid); color: #000; }
+.nav-burger {
+  order: 4;
+  display: none;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.nav-check {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  opacity: 0;
+}
+.bars { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 18px; }
+.bars i { display: block; height: 2px; background: var(--ink); transform-origin: center; }
+.nav-check:checked + .nav-burger { border-color: var(--acid); }
+.nav-check:checked + .nav-burger .bars i { background: var(--acid); }
+.nav-check:checked + .nav-burger .bars i:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-check:checked + .nav-burger .bars i:nth-child(2) { opacity: 0; }
+.nav-check:checked + .nav-burger .bars i:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+@media (min-width: 981px) {
+  .nav-check { display: none; }
+}
+@media (max-width: 980px) {
+  .nav-burger { display: inline-flex; }
+  .navlinks {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    order: 5;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 8px max(20px, env(safe-area-inset-left)) 16px max(20px, env(safe-area-inset-right));
+    background: #0c0c0b;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 24px 40px rgba(0, 0, 0, .55);
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-  .mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;font-size:12px}
-
-  /* NAV */
-  nav{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-  .logo{font-family:var(--mono);font-weight:700;letter-spacing:.2em;font-size:16px}
-  .logo b{color:var(--acid)}
-  .navlinks{display:flex;gap:26px}
-  .navlinks a{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);transition:color .2s}
-  .navlinks a:hover{color:var(--ink)}
-  .navcta{border:1px solid var(--acid);color:var(--acid);padding:8px 14px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
-  .navcta:hover{background:var(--acid);color:#000}
-  @media(max-width:760px){.navlinks{display:none}}
-
-  /* HERO */
-  header.hero{position:relative;padding:104px 0 68px;border-bottom:1px solid var(--line);overflow:hidden}
-  .grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:46px 46px;opacity:.35;mask-image:radial-gradient(ellipse at 50% 30%,#000 35%,transparent 78%)}
-  .hero .wrap{position:relative}
-  .eyebrow{color:var(--acid);margin-bottom:24px}
-  h1{font-size:clamp(40px,7.6vw,98px);line-height:.94;letter-spacing:-.02em;font-weight:800;text-transform:uppercase}
-  h1 .stroke{-webkit-text-stroke:2px var(--ink);color:transparent}
-  .lede{max-width:660px;margin:28px 0 16px;font-size:19px;color:#cfcdc2}
-  .hero-mission{max-width:620px;margin:0 0 34px;font-size:clamp(15px,1.7vw,19px);font-weight:600;color:var(--ink);line-height:1.5}
-  .hero-mission span{color:var(--acid)}
-  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--ink)}
-  .btn.solid{background:var(--acid);color:#000;border-color:var(--acid)}
-  .btn.solid:hover{background:#cdff4d}
-  .btn.ghost:hover{background:var(--ink);color:#000}
-
-  /* PATH RAIL in hero */
-  .pathrail{margin-top:48px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 0;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  .pathrail a{padding:5px 0;transition:color .2s}
-  .pathrail a:hover{color:var(--ink)}
-  .pathrail .sep{color:var(--acid);margin:0 12px;opacity:.6}
-  @media(max-width:640px){.pathrail .sep{margin:0 8px}}
-
-  section{padding:80px 0;border-bottom:1px solid var(--line)}
-  .sec-head{margin-bottom:10px}
-  .sec-head h2{font-size:clamp(30px,5vw,52px);text-transform:uppercase;letter-spacing:-.01em;line-height:1}
-  .sec-head h2 span{color:var(--acid)}
-  .sec-head p{color:var(--muted);max-width:580px;margin-top:16px;font-size:16px}
-  .sec-label{display:flex;align-items:center;gap:14px;color:var(--muted);margin-bottom:26px}
-  .sec-label::before{content:"";width:40px;height:1px;background:var(--acid)}
-
-  /* PATH GRID */
-  .pathgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-  @media(max-width:900px){.pathgrid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:600px){.pathgrid{grid-template-columns:1fr}}
-  .pcard{position:relative;border:1px solid var(--line);background:var(--bg-2);padding:26px 24px 22px 30px;display:flex;flex-direction:column;min-height:236px;transition:transform .2s,border-color .2s}
-  .pcard:hover{transform:translateY(-4px);border-color:var(--c)}
-  .pcard .bar{position:absolute;left:0;top:0;width:4px;height:100%;background:var(--c)}
-  .pcard .phase{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--c);display:flex;align-items:center;gap:9px}
-  .pcard .phase::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
-  .pcard h3{font-size:21px;text-transform:uppercase;letter-spacing:-.01em;margin:13px 0 3px;line-height:1.06}
-  .pcard .dom{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--muted);margin-bottom:13px;word-break:break-all}
-  .pcard p{color:#bdbcb2;font-size:14px;line-height:1.55;flex:1}
-  .pcard .go{margin-top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:8px;transition:color .2s}
-  .pcard:hover .go{color:var(--c)}
-  .pcard .go .arr{transition:transform .2s}
-  .pcard:hover .go .arr{transform:translateX(5px)}
-  .c-acid{--c:var(--acid)} .c-yellow{--c:var(--yellow)} .c-pink{--c:var(--pink)} .c-bone{--c:var(--bone)} .c-cyan{--c:var(--cyan)}
-
-  /* MOVEMENT (compact) */
-  .movement{background:var(--bg-2)}
-  .movement p.big{font-size:clamp(22px,3.4vw,36px);line-height:1.3;font-weight:600;letter-spacing:-.01em;max-width:960px}
-  .movement p.big span{color:var(--acid)}
-  .movement p.small{font-size:15px;color:var(--muted);max-width:640px;margin-top:24px;line-height:1.7}
-
-  /* ATLAS */
-  .atlas{position:relative;overflow:hidden}
-  .atlas .wrap{position:relative}
-  .atlas-inner{display:flex;align-items:center;justify-content:space-between;gap:48px;flex-wrap:wrap}
-  .atlas-copy{max-width:600px}
-  .atlas-copy h2{font-size:clamp(30px,5vw,52px);text-transform:uppercase;letter-spacing:-.01em;line-height:1;margin-bottom:20px}
-  .atlas-copy p{color:#bdbcb2;font-size:16px;line-height:1.7;margin-bottom:28px}
-  .atlas-map{flex:1;min-width:280px;height:230px;position:relative;border:1px solid var(--line);background:var(--bg-2)}
-  .atlas-map .node{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--acid);box-shadow:0 0 10px var(--acid)}
-  .atlas-map .node.y{background:var(--yellow);box-shadow:0 0 10px var(--yellow)}
-  .atlas-map .node.p{background:var(--pink);box-shadow:0 0 10px var(--pink)}
-  .atlas-map svg{position:absolute;inset:0;width:100%;height:100%}
-
-  /* CTA + JOURNEY */
-  .cta-band{background:var(--acid);color:#000;border:none;text-align:center}
-  .cta-band .wrap{display:block}
-  .cta-band h2{font-size:clamp(30px,5vw,58px);text-transform:uppercase;letter-spacing:-.02em;line-height:.95}
-  .cta-sub{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(0,0,0,.6);margin-top:18px}
-  .journey{position:relative;max-width:960px;margin:46px auto 0;display:flex;flex-direction:column;gap:32px}
-  .journey-curve{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
-  .jstep{position:relative;z-index:1;width:42%;height:96px;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:0 26px;border:2px solid #000;background:rgba(255,255,255,.16);text-align:left;transition:background .2s,transform .2s}
-  .jstep.left{align-self:flex-start}
-  .jstep.right{align-self:flex-end}
-  .jstep::after{content:"";position:absolute;top:50%;transform:translateY(-50%);width:14px;height:14px;border-radius:50%;background:#000;transition:background .2s,box-shadow .2s}
-  .jstep.left::after{right:-8px}
-  .jstep.right::after{left:-8px}
-  .jstep:hover{background:#000;transform:translateY(-2px)}
-  .jstep:hover::after{background:var(--acid);box-shadow:0 0 12px var(--acid)}
-  .jnum{font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:#000}
-  .jlabel{font-size:21px;font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:1;color:#000}
-  .jhost{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:rgba(0,0,0,.62)}
-  .jstep:hover .jnum,.jstep:hover .jlabel{color:var(--acid)}
-  .jstep:hover .jhost{color:rgba(180,255,0,.75)}
-  .cta-secondary{margin-top:46px;display:flex;gap:26px;justify-content:center;flex-wrap:wrap}
-  .cta-secondary a{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#000;border-bottom:1px solid rgba(0,0,0,.4);padding-bottom:3px;transition:opacity .2s}
-  .cta-secondary a:hover{opacity:.6}
-  @media(max-width:720px){
-    .journey{max-width:420px;gap:16px}
-    .journey-curve{display:none}
-    .jstep{width:100%;align-self:stretch;height:auto;padding:20px 22px}
-    .jstep::after{display:none}
+  .nav-check:checked ~ .navlinks { display: flex; }
+  .navlinks a {
+    color: var(--ink);
+    padding: 14px 4px;
+    font-size: 13px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
   }
+  .navlinks a:last-child { border-bottom: 0; }
+}
+@media (max-width: 380px) {
+  .logo { letter-spacing: .12em; font-size: 15px; }
+  .nav-bar { gap: 10px; }
+  .navcta { padding: 0 10px; letter-spacing: .08em; }
+}
 
-  /* FOOTER */
-  footer{padding:60px 0 44px;border:none}
-  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
-  @media(max-width:780px){.fgrid{grid-template-columns:1fr 1fr}}
-  footer .logo{font-size:22px;margin-bottom:14px}
-  footer p{color:var(--muted);font-size:14px;max-width:300px}
-  .fcol h5{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-bottom:16px}
-  .fcol a{display:block;color:#bdbcb2;font-size:14px;margin-bottom:10px}
-  .fcol a:hover{color:var(--acid)}
-  .fbar{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted);font-family:var(--mono);font-size:11px;letter-spacing:.12em}
+header.hero {
+  position: relative;
+  padding: 112px 0 84px;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+.grid-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 46px 46px;
+  opacity: .28;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 35%, transparent 78%);
+}
+.hero .wrap { position: relative; }
+.eyebrow { color: var(--acid); margin-bottom: 28px; }
+h1 {
+  font-size: clamp(44px, 7.6vw, 104px);
+  line-height: .92;
+  letter-spacing: -.03em;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+h1 .stroke { color: var(--acid); }
+.lede {
+  max-width: 40rem;
+  margin: 32px 0 18px;
+  font-size: clamp(17px, 1.6vw, 19px);
+  line-height: 1.65;
+  color: #d4d2c6;
+}
+.hero-mission {
+  max-width: 38rem;
+  margin: 0 0 36px;
+  font-size: clamp(16px, 1.7vw, 20px);
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.5;
+}
+.hero-mission span { color: var(--acid); }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 22px;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  border: 1px solid var(--ink);
+}
+.btn.solid { background: var(--acid); color: #000; border-color: var(--acid); }
+.btn.solid:hover { background: #cdff4d; }
+.btn.ghost:hover { background: var(--ink); color: #000; }
+
+section { padding: 96px 0; border-bottom: 1px solid var(--line); }
+.band { background: var(--bg-2); }
+.sec-head { margin-bottom: 8px; }
+.sec-head h2, .atlas-copy h2 {
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -.025em;
+  line-height: .96;
+  text-wrap: balance;
+}
+.sec-head h2 span { color: var(--acid); }
+.sec-head p {
+  color: var(--body);
+  max-width: 42rem;
+  margin-top: 20px;
+  font-size: 17px;
+  line-height: 1.65;
+}
+.sec-label { display: flex; align-items: center; gap: 14px; color: var(--meta); margin-bottom: 22px; }
+.sec-label::before { content: ""; width: 40px; height: 1px; background: var(--acid); }
+
+.hublist { border-top: 1px solid var(--line); margin-top: 36px; }
+.hubrow {
+  display: grid;
+  grid-template-columns: 10.75rem minmax(0, 1fr);
+  column-gap: 28px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.hubcat {
+  margin: 0;
+  padding: 22px 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--acid);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.hubpair { display: flex; flex-direction: column; min-width: 0; }
+.hubpair .hublink + .hublink { border-top: 1px solid var(--line); }
+.hublink {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "name go" "desc go";
+  gap: 6px 28px;
+  align-items: center;
+  min-height: 92px;
+  padding: 22px 14px;
+  color: inherit;
+  border-left: 3px solid transparent;
+}
+.hubname {
+  grid-area: name;
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 700;
+  letter-spacing: -.015em;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+.hubdesc { grid-area: desc; color: var(--body); font-size: 15px; line-height: 1.5; }
+.hubgo {
+  grid-area: go;
+  justify-self: end;
+  text-align: right;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .03em;
+  color: var(--meta);
+  max-width: 18rem;
+  overflow-wrap: anywhere;
+}
+.hubgo .arr { display: inline-block; }
+.hublink:hover, .hublink:focus-visible {
+  background: var(--hover);
+  border-left-color: var(--acid);
+}
+.hublink:hover .hubname, .hublink:focus-visible .hubname,
+.hublink:hover .hubgo, .hublink:focus-visible .hubgo { color: var(--acid); }
+@media (max-width: 800px) {
+  .hubrow { grid-template-columns: 1fr; align-items: start; }
+  .hubcat { padding: 18px 14px 0; }
+  .hublink {
+    grid-template-columns: 1fr;
+    grid-template-areas: "name" "desc" "go";
+    min-height: 0;
+    padding: 14px 14px 20px;
+  }
+  .hubgo { justify-self: start; text-align: left; max-width: none; }
+}
+
+.pathgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+@media (max-width: 900px) { .pathgrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .pathgrid { grid-template-columns: 1fr; } }
+.pcard {
+  position: relative;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  padding: 28px 24px 24px 30px;
+  display: flex;
+  flex-direction: column;
+  min-height: 248px;
+}
+.pcard:hover, .pcard:focus-visible { border-color: var(--c); }
+.pcard .bar { position: absolute; left: 0; top: 0; width: 4px; height: 100%; background: var(--c); }
+.pcard .phase {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--c);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.pcard .phase::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 8px currentColor;
+}
+.pcard h3 {
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -.015em;
+  margin: 14px 0 4px;
+  line-height: 1.08;
+}
+.pcard .dom {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .04em;
+  color: var(--meta);
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+.pcard p { color: var(--body); font-size: 15px; line-height: 1.6; flex: 1; }
+.pcard .go {
+  margin-top: 18px;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--meta);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.pcard:hover .go, .pcard:focus-visible .go { color: var(--c); }
+.pcard .go .arr { display: inline-block; }
+.c-acid { --c: var(--acid); }
+.c-yellow { --c: var(--yellow); }
+.c-pink { --c: var(--pink); }
+.c-bone { --c: var(--bone); }
+.c-cyan { --c: var(--cyan); }
+
+.movement { background: var(--bg-2); }
+.movement p.big {
+  font-size: clamp(24px, 3.4vw, 38px);
+  line-height: 1.28;
+  font-weight: 600;
+  letter-spacing: -.015em;
+  max-width: 58rem;
+  text-wrap: balance;
+}
+.movement p.big span { color: var(--acid); }
+.movement p.small {
+  font-size: 16px;
+  color: var(--body);
+  max-width: 42rem;
+  margin-top: 22px;
+  line-height: 1.7;
+}
+
+.atlas { position: relative; overflow: hidden; }
+.atlas .wrap { position: relative; }
+.atlas-inner { display: flex; align-items: center; justify-content: space-between; gap: 48px; flex-wrap: wrap; }
+.atlas-copy { max-width: 38rem; }
+.atlas-copy h2 { margin-bottom: 20px; }
+.atlas-copy p { color: var(--body); font-size: 17px; line-height: 1.7; margin-bottom: 28px; }
+.atlas-map {
+  flex: 1 1 280px;
+  min-width: 0;
+  width: 100%;
+  max-width: 480px;
+  height: clamp(180px, 40vw, 230px);
+  position: relative;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+}
+.atlas-map .node { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: var(--acid); box-shadow: 0 0 10px var(--acid); }
+.atlas-map .node.y { background: var(--yellow); box-shadow: 0 0 10px var(--yellow); }
+.atlas-map .node.p { background: var(--pink); box-shadow: 0 0 10px var(--pink); }
+.atlas-map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.cta-band { background: var(--acid); color: #000; border: none; text-align: center; }
+.cta-band .wrap { display: block; }
+.cta-band h2 {
+  font-size: clamp(32px, 5vw, 60px);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -.03em;
+  line-height: .94;
+  text-wrap: balance;
+}
+.cta-sub {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--j-meta);
+  margin-top: 18px;
+}
+.journey {
+  position: relative;
+  max-width: 960px;
+  margin: 48px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.journey-curve {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+.jstep {
+  position: relative;
+  z-index: 1;
+  width: 42%;
+  min-height: 96px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 16px 26px;
+  border: 2px solid #000;
+  background: rgba(255, 255, 255, .16);
+  text-align: left;
+}
+.jstep.left { align-self: flex-start; }
+.jstep.right { align-self: flex-end; }
+.jstep::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #000;
+}
+.jstep.left::after { right: -8px; }
+.jstep.right::after { left: -8px; }
+.jstep:hover, .jstep:focus-visible { background: #000; }
+.jstep:hover::after, .jstep:focus-visible::after { background: var(--acid); box-shadow: 0 0 12px var(--acid); }
+.jnum { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .16em; color: #000; }
+.jlabel { font-size: 21px; font-weight: 700; text-transform: uppercase; letter-spacing: -.01em; line-height: 1.1; color: #000; }
+.jhost { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--j-meta); overflow-wrap: anywhere; }
+.jstep:hover .jnum, .jstep:hover .jlabel,
+.jstep:focus-visible .jnum, .jstep:focus-visible .jlabel,
+.jstep:hover .jhost, .jstep:focus-visible .jhost { color: var(--acid); }
+.cta-secondary { margin-top: 48px; display: flex; gap: 28px; justify-content: center; flex-wrap: wrap; }
+.cta-secondary a {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #000;
+  border-bottom: 1px solid rgba(0, 0, 0, .55);
+  padding: 8px 0;
+}
+.cta-secondary a:hover { border-bottom-color: #000; }
+@media (max-width: 720px) {
+  .journey { max-width: 420px; gap: 14px; }
+  .journey-curve { display: none; }
+  .jstep { width: 100%; align-self: stretch; padding: 18px 20px; }
+  .jstep::after { display: none; }
+}
+
+footer { padding: 72px 0 48px; border: none; }
+.fgrid { display: grid; grid-template-columns: 1.25fr 1fr 1fr .9fr .85fr; gap: 32px 28px; }
+footer .logo { font-size: 22px; margin-bottom: 16px; }
+footer p { color: var(--body); font-size: 15px; line-height: 1.6; max-width: 32ch; }
+.fcol h5 {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .14em;
+  color: var(--meta);
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.fcol a {
+  display: block;
+  color: var(--body);
+  font-size: 14px;
+  line-height: 1.4;
+  padding: 6px 0;
+}
+.fcol a:hover { color: var(--acid); }
+.fbar {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--meta);
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .1em;
+}
+@media (max-width: 980px) {
+  .fgrid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .wrap {
+    padding-left: max(20px, env(safe-area-inset-left));
+    padding-right: max(20px, env(safe-area-inset-right));
+  }
+  section { padding: 64px 0; }
+  header.hero { padding: 72px 0 52px; }
+  .fgrid { grid-template-columns: 1fr; }
+  footer { padding: 56px 0 36px; }
+}
+@media (max-height: 700px) and (min-width: 800px) {
+  header.hero { padding: 72px 0 48px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .navlinks a, .navcta, .btn, .pcard, .pcard .go .arr, .jstep, .jstep::after,
+  .cta-secondary a, .hublink, .hubgo .arr, .fcol a, .bars i {
+    transition: color .2s, background-color .2s, border-color .2s, transform .2s, opacity .2s, box-shadow .2s;
+  }
+  .pcard:hover { transform: translateY(-4px); }
+  .jstep:hover { transform: translateY(-2px); }
+  .pcard:hover .go .arr, .hublink:hover .hubgo .arr { transform: translateX(4px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pcard:hover, .jstep:hover, .hubgo .arr, .pcard .go .arr { transform: none; }
+}
+@media (forced-colors: active) {
+  .grid-bg { display: none; }
+  .btn, .navcta, .nav-burger, .pcard, .hublink, .jstep, .atlas-map {
+    border: 1px solid ButtonText;
+  }
+  h1 .stroke { color: CanvasText; }
+}
 </style>
 </head>
 <body>
-
-<nav>
-  <div class="wrap">
+<a class="skip" href="#content">Skip to content</a>
+<nav aria-label="Primary">
+  <div class="wrap nav-bar">
     <a class="logo" href="#top">BIO<b>PUNK</b></a>
-    <div class="navlinks">
+    <input class="nav-check" id="nav-check" type="checkbox" aria-controls="navlinks" />
+    <label class="nav-burger" for="nav-check" aria-expanded="false">
+      <span class="sr-only">Menu</span>
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </label>
+    <div class="navlinks" id="navlinks">
+      <a href="#ecosystem">Ecosystem</a>
       <a href="#path">The path</a>
       <a href="#manifesto">Manifesto</a>
       <a href="#atlas">Atlas</a>
-      <a href="https://luma.com/biopunk" target="_blank" rel="noopener">Events</a>
+      <a href="https://biopunknews.netlify.app" target="_blank" rel="noopener noreferrer">News</a>
+      <a href="https://luma.com/biopunk" target="_blank" rel="noopener noreferrer">Events</a>
     </div>
-    <a class="navcta" href="https://discord.gg/8wtYYtpHNN" target="_blank" rel="noopener">Join Discord</a>
+    <a class="navcta" href="https://discord.gg/8wtYYtpHNN" target="_blank" rel="noopener noreferrer">Join Discord</a>
   </div>
 </nav>
 
+<main id="content" tabindex="-1">
 <header class="hero" id="top">
-  <div class="grid-bg"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
   <div class="wrap">
     <div class="eyebrow mono">// The open biotech movement</div>
     <h1>Biopunk is<br><span class="stroke">not dead.</span></h1>
@@ -176,12 +741,79 @@
     <p class="hero-mission">Our mission — <span>enable access to experimental science for all.</span></p>
     <div class="hero-cta">
       <a class="btn solid" href="#path">Walk the path →</a>
+      <a class="btn ghost" href="#ecosystem">Ecosystem</a>
       <a class="btn ghost" href="#atlas">Global Biolab Atlas</a>
     </div>
   </div>
 </header>
 
+<section id="ecosystem" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-label mono">// Ecosystem</div>
+      <h2>Five <span>doors</span></h2>
+      <p>Start here when you want the movement as a map of places, not a single project. Five doors cover Houses, Labs, News, Grants, and Capital.</p>
+    </div>
+    <div class="hublist">
+      <article class="hubrow">
+        <h3 class="hubcat">01 · Houses</h3>
+        <a class="hublink" href="https://biopunk.house" target="_blank" rel="noopener noreferrer">
+          <span class="hubname">Biopunk House</span>
+          <span class="hubdesc">A live-in residency that accelerates founders.</span>
+          <span class="hubgo">biopunk.house <span class="arr" aria-hidden="true">↗</span></span>
+          <span class="sr-only">Opens in a new tab.</span>
+        </a>
+      </article>
+      <article class="hubrow">
+        <h3 class="hubcat">02 · Labs</h3>
+        <div class="hubpair">
+          <a class="hublink" href="https://biopunklab.com" target="_blank" rel="noopener noreferrer">
+            <span class="hubname">Biopunk Lab</span>
+            <span class="hubdesc">The world's largest open-access biolab.</span>
+            <span class="hubgo">biopunklab.com <span class="arr" aria-hidden="true">↗</span></span>
+            <span class="sr-only">Opens in a new tab.</span>
+          </a>
+          <a class="hublink" href="https://global-biolab-atlas.netlify.app" target="_blank" rel="noopener noreferrer">
+            <span class="hubname">Global Biolab Atlas</span>
+            <span class="hubdesc">A living map of community biotech and open-science labs worldwide.</span>
+            <span class="hubgo">global-biolab-atlas.netlify.app <span class="arr" aria-hidden="true">↗</span></span>
+            <span class="sr-only">Opens in a new tab.</span>
+          </a>
+        </div>
+      </article>
+      <article class="hubrow">
+        <h3 class="hubcat">03 · News</h3>
+        <a class="hublink" href="https://biopunknews.netlify.app" target="_blank" rel="noopener noreferrer">
+          <span class="hubname">Biopunk News</span>
+          <span class="hubdesc">The community-ranked biotech feed.</span>
+          <span class="hubgo">biopunknews.netlify.app <span class="arr" aria-hidden="true">↗</span></span>
+          <span class="sr-only">Opens in a new tab.</span>
+        </a>
+      </article>
+      <article class="hubrow">
+        <h3 class="hubcat">04 · Grants</h3>
+        <a class="hublink" href="https://primordiagrants.com" target="_blank" rel="noopener noreferrer">
+          <span class="hubname">Primordia Grants</span>
+          <span class="hubdesc">Fast microgrants — up to $3,000 — for early-stage biology experiments.</span>
+          <span class="hubgo">primordiagrants.com <span class="arr" aria-hidden="true">↗</span></span>
+          <span class="sr-only">Opens in a new tab.</span>
+        </a>
+      </article>
+      <article class="hubrow">
+        <h3 class="hubcat">05 · Capital</h3>
+        <a class="hublink" href="https://biopunkvc.com" target="_blank" rel="noopener noreferrer">
+          <span class="hubname">Biopunk VC</span>
+          <span class="hubdesc">Funders for the earliest stage of biotech.</span>
+          <span class="hubgo">biopunkvc.com <span class="arr" aria-hidden="true">↗</span></span>
+          <span class="sr-only">Opens in a new tab.</span>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- THE PATH / GRID -->
+
 <section id="path">
   <div class="wrap">
     <div class="sec-head">
@@ -303,22 +935,27 @@
   </div>
 </section>
 
+
 <!-- MANIFESTO -->
+
 <section id="manifesto" class="movement">
   <div class="wrap">
+    <h2 class="sr-only">The manifesto</h2>
     <div class="sec-label mono">// The manifesto</div>
     <p class="big">We all share DNA. It's the source code of life, and the fact that the majority of the world remains illiterate in this hidden language is a <span>problem</span>.</p>
     <p class="small">This community exists to play at the edges of the possible with life. It is only through play that we are able to learn. It is only through building that we are able to grow.</p>
     <p class="small">There are no third spaces available for play in biotechnology. The current systems gatekeep understanding and interaction with our bodies and our planet.</p>
     <p class="small">We are not hackers. We don't exploit a system for personal benefit. We're punks. We work together to rebel against convention for mutual aid.</p>
     <p class="big" style="margin-top:40px">Punk isn't dead. <span>Support your local scene. Join the revolution.</span></p>
-    <p class="small mono" style="margin-top:26px;font-size:12px;color:var(--muted);opacity:.7">// Full manifesto — coming soon</p>
+    <p class="small mono" style="margin-top:26px;font-size:12px;color:var(--meta)">// Full manifesto — coming soon</p>
   </div>
 </section>
 
+
 <!-- ATLAS -->
+
 <section id="atlas" class="atlas">
-  <div class="grid-bg" style="mask-image:radial-gradient(ellipse at 70% 50%,#000 30%,transparent 75%)"></div>
+  <div class="grid-bg" style="mask-image:radial-gradient(ellipse at 70% 50%,#000 30%,transparent 75%)" aria-hidden="true"></div>
   <div class="wrap">
     <div class="atlas-inner">
       <div class="atlas-copy">
@@ -345,7 +982,9 @@
   </div>
 </section>
 
+
 <!-- CTA / JOURNEY -->
+
 <section id="join" class="cta-band">
   <div class="wrap">
     <h2>Come build<br>biology with us.</h2>
@@ -357,45 +996,49 @@
       </svg>
 
       <a class="jstep left" href="https://polygenik.com/" target="_blank" rel="noopener">
-        <span class="jnum">01</span><span class="jlabel">Get Inspired</span><span class="jhost">polygenik.com ↗</span>
+        <span class="jnum">01</span><span class="jlabel">Get Inspired</span><span class="jhost">polygenik.com&nbsp;↗</span>
       </a>
       <a class="jstep right" href="https://cellsius.org/" target="_blank" rel="noopener">
-        <span class="jnum">02</span><span class="jlabel">Take a Class</span><span class="jhost">cellsius.org ↗</span>
+        <span class="jnum">02</span><span class="jlabel">Take a Class</span><span class="jhost">cellsius.org&nbsp;↗</span>
       </a>
       <a class="jstep left" href="https://biopunk.io/" target="_blank" rel="noopener">
-        <span class="jnum">03</span><span class="jlabel">Go to a Hackathon</span><span class="jhost">biopunk.io ↗</span>
+        <span class="jnum">03</span><span class="jlabel">Go to a Hackathon</span><span class="jhost">biopunk.io&nbsp;↗</span>
       </a>
       <a class="jstep right" href="https://crablaboratory.com/" target="_blank" rel="noopener">
-        <span class="jnum">04</span><span class="jlabel">Buy Equipment</span><span class="jhost">crablaboratory.com ↗</span>
+        <span class="jnum">04</span><span class="jlabel">Buy Equipment</span><span class="jhost">crablaboratory.com&nbsp;↗</span>
       </a>
       <a class="jstep left" href="https://primordiagrants.com/" target="_blank" rel="noopener">
-        <span class="jnum">05</span><span class="jlabel">Apply for a Grant</span><span class="jhost">primordiagrants.com ↗</span>
+        <span class="jnum">05</span><span class="jlabel">Apply for a Grant</span><span class="jhost">primordiagrants.com&nbsp;↗</span>
       </a>
       <a class="jstep right" href="https://global-biolab-atlas.netlify.app/" target="_blank" rel="noopener">
-        <span class="jnum">06</span><span class="jlabel">Join a Lab</span><span class="jhost">global-biolab-atlas.netlify.app ↗</span>
+        <span class="jnum">06</span><span class="jlabel">Join a Lab</span><span class="jhost">global-biolab-atlas.netlify.app&nbsp;↗</span>
       </a>
       <a class="jstep left" href="https://biopunkvc.com/" target="_blank" rel="noopener">
-        <span class="jnum">07</span><span class="jlabel">Secure Money</span><span class="jhost">biopunkvc.com ↗</span>
+        <span class="jnum">07</span><span class="jlabel">Secure Money</span><span class="jhost">biopunkvc.com&nbsp;↗</span>
       </a>
       <a class="jstep right" href="https://fathomm.org/" target="_blank" rel="noopener">
-        <span class="jnum">08</span><span class="jlabel">Find a Clinic</span><span class="jhost">fathomm.org ↗</span>
+        <span class="jnum">08</span><span class="jlabel">Find a Clinic</span><span class="jhost">fathomm.org&nbsp;↗</span>
       </a>
       <a class="jstep left" href="https://templelab.org/" target="_blank" rel="noopener">
-        <span class="jnum">09</span><span class="jlabel">Run a Test</span><span class="jhost">templelab.org ↗</span>
+        <span class="jnum">09</span><span class="jlabel">Run a Test</span><span class="jhost">templelab.org&nbsp;↗</span>
       </a>
       <a class="jstep right" href="https://biologicalfrontierfoundation.org/" target="_blank" rel="noopener">
-        <span class="jnum">10</span><span class="jlabel">Protect Yourself</span><span class="jhost">biologicalfrontierfoundation.org ↗</span>
+        <span class="jnum">10</span><span class="jlabel">Protect Yourself</span><span class="jhost">biologicalfrontierfoundation.org&nbsp;↗</span>
       </a>
     </div>
 
     <div class="cta-secondary">
-      <a href="https://discord.gg/8wtYYtpHNN" target="_blank" rel="noopener">Join the Discord ↗</a>
-      <a href="https://luma.com/biopunk" target="_blank" rel="noopener">Upcoming events ↗</a>
+      <a href="https://discord.gg/8wtYYtpHNN" target="_blank" rel="noopener">Join the Discord&nbsp;↗</a>
+      <a href="https://luma.com/biopunk" target="_blank" rel="noopener">Upcoming events&nbsp;↗</a>
     </div>
   </div>
 </section>
 
+
+</main>
+
 <!-- FOOTER -->
+
 <footer>
   <div class="wrap">
     <div class="fgrid">
@@ -405,27 +1048,37 @@
       </div>
       <div class="fcol">
         <h5>The path · 01–06</h5>
-        <a href="https://polygenik.com/" target="_blank" rel="noopener">01 Play · Polygenik ↗</a>
-        <a href="http://cellsius.org/" target="_blank" rel="noopener">02 Learn · Cellsius ↗</a>
-        <a href="http://crablaboratory.com/" target="_blank" rel="noopener">03 Equip · Crab Lab ↗</a>
-        <a href="https://biopunk.io/" target="_blank" rel="noopener">04 Prototype · Biohackathon ↗</a>
-        <a href="https://primordiagrants.com/" target="_blank" rel="noopener">05 Grants · Primordia ↗</a>
-        <a href="https://biopunklab.com" target="_blank" rel="noopener">06 Incubate · Biopunk Lab ↗</a>
+        <a href="https://polygenik.com/" target="_blank" rel="noopener noreferrer">01 Play · Polygenik&nbsp;↗</a>
+        <a href="http://cellsius.org/" target="_blank" rel="noopener noreferrer">02 Learn · Cellsius&nbsp;↗</a>
+        <a href="http://crablaboratory.com/" target="_blank" rel="noopener noreferrer">03 Equip · Crab Lab&nbsp;↗</a>
+        <a href="https://biopunk.io/" target="_blank" rel="noopener noreferrer">04 Prototype · Biohackathon&nbsp;↗</a>
+        <a href="https://primordiagrants.com/" target="_blank" rel="noopener noreferrer">05 Grants · Primordia&nbsp;↗</a>
+        <a href="https://biopunklab.com" target="_blank" rel="noopener noreferrer">06 Incubate · Biopunk Lab&nbsp;↗</a>
       </div>
       <div class="fcol">
         <h5>The path · 07–12</h5>
-        <a href="https://biopunk.house" target="_blank" rel="noopener">07 Accelerate · Biopunk House ↗</a>
-        <a href="https://biopunkvc.com" target="_blank" rel="noopener">08 Finance · Biopunk VC ↗</a>
-        <a href="https://fathomm.org/" target="_blank" rel="noopener">09 Clinic · Fathomm ↗</a>
-        <a href="https://templelab.org/" target="_blank" rel="noopener">10 Test · Temple Lab ↗</a>
-        <a href="https://biologicalfrontierfoundation.org/" target="_blank" rel="noopener">11 Regulate · Biological Frontier Foundation ↗</a>
-        <a href="https://emergence.institute/" target="_blank" rel="noopener">12 Speculate · Emergence Institute ↗</a>
+        <a href="https://biopunk.house" target="_blank" rel="noopener noreferrer">07 Accelerate · Biopunk House&nbsp;↗</a>
+        <a href="https://biopunkvc.com" target="_blank" rel="noopener noreferrer">08 Finance · Biopunk VC&nbsp;↗</a>
+        <a href="https://fathomm.org/" target="_blank" rel="noopener noreferrer">09 Clinic · Fathomm&nbsp;↗</a>
+        <a href="https://templelab.org/" target="_blank" rel="noopener noreferrer">10 Test · Temple Lab&nbsp;↗</a>
+        <a href="https://biologicalfrontierfoundation.org/" target="_blank" rel="noopener noreferrer">11 Regulate · Biological Frontier Foundation&nbsp;↗</a>
+        <a href="https://emergence.institute/" target="_blank" rel="noopener noreferrer">12 Speculate · Emergence Institute&nbsp;↗</a>
+      </div>
+      <div class="fcol">
+        <h5>Ecosystem</h5>
+        <a href="https://biopunk.house" target="_blank" rel="noopener noreferrer">Houses · Biopunk House&nbsp;↗</a>
+        <a href="https://biopunklab.com" target="_blank" rel="noopener noreferrer">Labs · Biopunk Lab&nbsp;↗</a>
+        <a href="https://global-biolab-atlas.netlify.app" target="_blank" rel="noopener noreferrer">Labs · Biolab Atlas&nbsp;↗</a>
+        <a href="https://biopunknews.netlify.app" target="_blank" rel="noopener noreferrer">News · Biopunk News&nbsp;↗</a>
+        <a href="https://primordiagrants.com" target="_blank" rel="noopener noreferrer">Grants · Primordia&nbsp;↗</a>
+        <a href="https://biopunkvc.com" target="_blank" rel="noopener noreferrer">Capital · Biopunk VC&nbsp;↗</a>
       </div>
       <div class="fcol">
         <h5>Connect</h5>
-        <a href="https://discord.gg/8wtYYtpHNN" target="_blank" rel="noopener">Discord ↗</a>
-        <a href="https://luma.com/biopunk" target="_blank" rel="noopener">Events ↗</a>
-        <a href="https://global-biolab-atlas.netlify.app/" target="_blank" rel="noopener">Global Biolab Atlas ↗</a>
+        <a href="https://discord.gg/8wtYYtpHNN" target="_blank" rel="noopener noreferrer">Discord&nbsp;↗</a>
+        <a href="https://luma.com/biopunk" target="_blank" rel="noopener noreferrer">Events&nbsp;↗</a>
+        <a href="https://biopunknews.netlify.app" target="_blank" rel="noopener noreferrer">Biopunk News&nbsp;↗</a>
+        <a href="https://global-biolab-atlas.netlify.app/" target="_blank" rel="noopener noreferrer">Global Biolab Atlas&nbsp;↗</a>
         <a href="#manifesto">Manifesto</a>
         <a href="mailto:hello@biopunklab.com">hello@biopunklab.com</a>
       </div>
@@ -437,5 +1090,41 @@
   </div>
 </footer>
 
+
+<script>
+(function () {
+  var box = document.getElementById("nav-check");
+  var burger = document.querySelector(".nav-burger");
+  if (!box || !burger) return;
+  var name = burger.querySelector(".sr-only");
+  function sync() {
+    var open = box.checked;
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    if (name) name.textContent = open ? "Close menu" : "Menu";
+  }
+  sync();
+  box.addEventListener("change", sync);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && box.checked) {
+      box.checked = false;
+      sync();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!box.checked) return;
+    var nav = document.querySelector("nav");
+    if (nav && !nav.contains(e.target)) {
+      box.checked = false;
+      sync();
+    }
+  });
+  document.querySelectorAll(".navlinks a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      box.checked = false;
+      sync();
+    });
+  });
+})();
+</script>
 </body>
 </html>
